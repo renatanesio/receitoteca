@@ -3,37 +3,37 @@
      CORES DA IDENTIDADE VISUAL
   ================================= */
 
-  --color-primary: #C83072;
-  --color-primary-hover: #A91F5B;
-  --color-primary-light: #FCE4EE;
+  --color-primary: #B01969;
+  --color-primary-hover: #8D174F;
+  --color-primary-light: #F3DCE6;
 
-  --color-secondary: #ED5F8F;
-  --color-secondary-light: #FADFE9;
-
+  --color-secondary: #D83F7C;
+  --color-secondary-light: #F8E8EF;
 /* =================================
      TEXTOS
   ================================= */
 
-  --color-text: #321B2B;
-  --color-text-secondary: #91727A;
+  --color-text: #321020;
+  --color-text-secondary: #684452;
+  --color-text-muted: #805F6C;
   --color-text-inverse: #FFFFFF;
   --color-text-link: var(--color-primary);
-
+  
   /* =================================
      BACKGROUNDS
   ================================= */
 
-  --color-background: #FDF4F7;
-  --color-background-secondary: #FCE4EE;
+--color-background: #F8E8EF;
+  --color-background-secondary: #F3DCE6;
   --color-surface: #FFFFFF;
-  --color-surface-hover: #F7EFF1;
-
+  --color-surface-hover: #F9EFF3;
+  
 /* =================================
      BORDAS E DIVISORES
   ================================= */
 
-  --color-border: #EDDBDC;
-  --color-divider: #F1E4E9;
+--color-border: #DCC0CD;
+  --color-divider: #E9D5DE;
   --color-border-focus: var(--color-primary);
-
+  
 }
