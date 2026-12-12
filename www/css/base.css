@@ -1,0 +1,39 @@
+:root {
+  /* =================================
+     CORES DA IDENTIDADE VISUAL
+  ================================= */
+
+  --color-primary: #C83072;
+  --color-primary-hover: #A91F5B;
+  --color-primary-light: #FCE4EE;
+
+  --color-secondary: #ED5F8F;
+  --color-secondary-light: #FADFE9;
+
+/* =================================
+     TEXTOS
+  ================================= */
+
+  --color-text: #321B2B;
+  --color-text-secondary: #91727A;
+  --color-text-inverse: #FFFFFF;
+  --color-text-link: var(--color-primary);
+
+  /* =================================
+     BACKGROUNDS
+  ================================= */
+
+  --color-background: #FDF4F7;
+  --color-background-secondary: #FCE4EE;
+  --color-surface: #FFFFFF;
+  --color-surface-hover: #F7EFF1;
+
+/* =================================
+     BORDAS E DIVISORES
+  ================================= */
+
+  --color-border: #EDDBDC;
+  --color-divider: #F1E4E9;
+  --color-border-focus: var(--color-primary);
+
+}
