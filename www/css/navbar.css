@@ -17,7 +17,6 @@
   min-height: var(--navbar-height);
   flex: 1;
   display: flex;
-  text-align: center;
   text-decoration-line: none;
   color: var(--color-text);
   align-items: center;

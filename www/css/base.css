@@ -34,7 +34,7 @@
   --spacing-small: 8px;
   --spacing-medium: 16px;
   --spacing-large: 24px;
-  --navbar-height: 51px
+  --navbar-height: 51px;
 }
 
 /* ========================================
@@ -50,7 +50,5 @@ body {
   background: var(--color-background);
   font-family: system-ui, sans-serif;
   color: var(--color-text);
-  padding-bottom: var(--navbar-height);
-  
+  padding-bottom: calc(var(--navbar-height) + var(--spacing-medium));
 }
-
