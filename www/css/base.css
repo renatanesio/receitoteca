@@ -1,56 +1,56 @@
 /* ========================================
-   CSS RESET
-======================================== */
-
-* {
-    box-sizing: border-box;
-}
-
-body {
-    margin: 0;
-    padding: 0;
-}
-
-/* ========================================
    CSS VARIABLES
 ======================================== */
 
 :root {
-  /* =================================
-     CORES DA IDENTIDADE VISUAL
-  ================================= */
-
+     
+  /*CORES DA IDENTIDADE VISUAL*/
   --color-primary: #B01969;
   --color-primary-hover: #8D174F;
   --color-primary-light: #F3DCE6;
 
   --color-secondary: #D83F7C;
   --color-secondary-light: #F8E8EF;
-/* =================================
-     TEXTOS
-  ================================= */
 
+  /*TEXTOS*/
   --color-text: #321020;
   --color-text-secondary: #684452;
   --color-text-muted: #805F6C;
   --color-text-inverse: #FFFFFF;
   --color-text-link: var(--color-primary);
   
-  /* =================================
-     BACKGROUNDS
-  ================================= */
-
---color-background: #F8E8EF;
+  /*BACKGROUNDS*/
+  --color-background: #F8E8EF;
   --color-background-secondary: #F3DCE6;
   --color-surface: #FFFFFF;
   --color-surface-hover: #F9EFF3;
   
-/* =================================
-     BORDAS E DIVISORES
-  ================================= */
-
---color-border: #DCC0CD;
+  /*BORDAS E DIVISORES*/
+  --color-border: #DCC0CD;
   --color-divider: #E9D5DE;
   --color-border-focus: var(--color-primary);
   
+  /*ESPAÇAMENTOS*/
+  --spacing-small: 8px;
+  --spacing-medium: 16px;
+  --spacing-large: 24px;
+  --navbar-height: 51px
 }
+
+/* ========================================
+   CSS RESET
+======================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--color-background);
+  font-family: system-ui, sans-serif;
+  color: var(--color-text);
+  padding-bottom: var(--navbar-height);
+  
+}
+
