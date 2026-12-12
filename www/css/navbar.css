@@ -9,8 +9,8 @@
   left:0;
   right:0;
   padding: 0;
-  background: #FDF3F6;
-  border-top: 2px solid #F7DBE8;
+  background: var(--color-background);
+  border-top: 2px solid var(--color-border);
 }
 
 .navbar a {
@@ -18,5 +18,5 @@
   flex: 1;
   text-align: center;
   text-decoration-line: none;
-  color: #655062;
+  color: var(--color-text);
 }
