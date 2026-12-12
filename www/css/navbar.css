@@ -3,14 +3,20 @@
 */
 .navbar {
   align-items: center;
-  justify-content: space-between;
   display: flex;
   position: fixed;
   bottom: 0;
   left:0;
   right:0;
-  padding-left: 5px;
-  padding-bottom: 5px;
-  padding-right: 5px;
-  padding-right: 5px;
+  padding: 0;
+  background: #FDF3F6;
+  border-top: 2px solid #F7DBE8;
+}
+
+.navbar a {
+  padding: 15px 5px;
+  flex: 1;
+  text-align: center;
+  text-decoration-line: none;
+  color: #655062;
 }
