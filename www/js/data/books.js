@@ -43,3 +43,8 @@ export function getBooks() {
   ];
   return books;
 }
+
+export function getBookById(id) {
+  const book = getBooks().find(b => b.id == Number(id));
+  return book;
+}

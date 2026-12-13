@@ -2,9 +2,15 @@
 * www/css/home.css
 */
 .shelf {
-display: grid;
-grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
-gap: var(--spacing-small);
+  --shelf-gap: var(--spacing-small);
+  --wood-light: #D99A5B;
+  --wood-dark: #9C6032;
+  --shelf-height: 10px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+  column-gap: var(--shelf-gap);
+  row-gap: var(--spacing-large);
+  padding-bottom: 12px;  /* para a última tábua e sua sombra */
 }
 
 .book {
@@ -12,14 +18,42 @@ gap: var(--spacing-small);
   align-items: center;
   justify-content: center;
   aspect-ratio: 3/4;
-  border-radius: var(--radius-small);
+  border-radius: 3px 10px 10px 3px;
   text-decoration-line: none;
+  position: relative;
+  box-shadow:
+    inset -4px 0 0 rgba(255, 255, 255, 0.6),  /* páginas */
+    4px 4px 8px rgba(50, 16, 32, 0.3); /* volume */
+  --spine-width: 10px;
+}
+
+.book::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: var(--spine-width);
+  background: rgba(0, 0, 0, 0.22);
+  border-right: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+/* pedaço da prateleira sob cada livro */
+.book::after {
+  content: "";
+  position: absolute;
+  top: 100%;          /* começa onde o livro termina */
+  left: calc(var(--shelf-gap)/-2);         /* metade do gap de cada lado */
+  right: calc(var(--shelf-gap)/-2);         /* metade do gap de cada lado */
+  height: var(--shelf-height);
+  background: linear-gradient(var(--wood-light), var(--wood-dark));
+  box-shadow: 0 4px 6px rgba(50, 16, 32, 0.25);
 }
 
 .book h2 {
   font-size: 14px;
   text-align: center;
-  padding: var(--spacing-small);
+  padding: var(--spacing-medium);
 }
 
 #app {

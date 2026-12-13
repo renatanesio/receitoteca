@@ -4,6 +4,7 @@
 import {showSettings} from './views/settingsView.js';
 import {showHome} from './views/homeView.js';
 import {showFavorites} from './views/favoritesView.js';
+import {showBook} from './views/bookView.js';
 
 // Contorno: o preview do Spck entrega a página sem o viewport
 if (!document.querySelector('meta[name="viewport"]')) {
@@ -23,7 +24,10 @@ function showScreen() {
     showFavorites();
   } else if (route === '#/settings') {
     showSettings();
-  } else {
+  } else if (route.startsWith('#/book/')) {
+    const bookId = route.split('/').pop();
+    showBook(bookId);
+} else {
     showHome();
   }
 }
