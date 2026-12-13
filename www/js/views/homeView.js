@@ -14,8 +14,8 @@ export function showHome() {
   
   const app = document.querySelector('#app');
   app.innerHTML = `
-  <h1>Início</h1>
-  <p>Aqui está um parágrafo da tela de início.</p>
+  <h1>Minha biblioteca</h1>
+  <p>Meus Livros</p>
   <div class="shelf">
   ${cards}
   </div>
