@@ -34,6 +34,14 @@
   --spacing-small: 8px;
   --spacing-medium: 16px;
   --spacing-large: 24px;
+  
+  /* ARREDONDAMENTOS */
+  --radius-small: 8px;
+  --radius-medium: 12px;
+  --radius-large: 18px;
+  --radius-xlarge: 24px;
+  --radius-pill: 999px;
+  
   --navbar-height: 51px;
 }
 
