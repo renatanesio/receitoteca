@@ -25,3 +25,10 @@ gap: var(--spacing-small);
 #app {
   margin: var(--spacing-small);
 }
+
+@media (orientation: landscape) and (max-height: 500px) {
+ h1 {
+  font-size: 24px;
+}
+  
+}
